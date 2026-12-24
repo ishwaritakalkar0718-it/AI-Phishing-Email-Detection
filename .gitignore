@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+CEAS_08.csv
+CEAS_08_small.csv
